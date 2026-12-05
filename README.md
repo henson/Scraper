@@ -2,6 +2,6 @@
 
 We scrape the github trending page of these languages: go, python, javascript, swift, html, ruby, and push a markdown result everyday.
 
-[2026-12-05.md](https://github.com/henson/Scraper/blob/master/2026-12-05.md)
+[2026-12-06.md](https://github.com/henson/Scraper/blob/master/2026-12-06.md)
 
-Last Updated: 2026-12-05 00:03:48
+Last Updated: 2026-12-06 00:16:10
